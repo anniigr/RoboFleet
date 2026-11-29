@@ -17,6 +17,8 @@ Projekt semestralny z przedmiotu **Inżynieria Oprogramowania**, Wydział Matema
 |---|---|---|
 | 1 | Historyjki użytkownika, diagramy przypadków użycia, karty historyjek i opisy przypadków użycia, diagramy klas | [Dokument](checkpoint1/RoboFleet_Checkpoint1.pdf) · [Prezentacja](checkpoint1/RoboFleet_Checkpoint1_slides.pdf) |
 | 2 | Diagramy stanów kluczowych obiektów biznesowych, diagramy aktywności kluczowych funkcjonalności | [Dokument](checkpoint2/RoboFleet_Checkpoint2.pdf) · [Prezentacja](checkpoint2/RoboFleet_Checkpoint2_slides.pdf) · [Notatki do prezentacji](checkpoint2/Prezentacja_notatki.pdf) |
+| 3 | Diagramy sekwencji komunikacji między komponentami, schematy wiadomości REST API i SignalR (OpenAPI 3.1) | [Dokument](checkpoint3/RoboFleet_Checkpoint3.pdf) · [Prezentacja](checkpoint3/RoboFleet_Checkpoint3_slides.pdf) |
+| 4 | Prezentacja aplikacji w formie spotkania z inwestorami, przykładowy interfejs aplikacji | [Prezentacja](checkpoint4/RoboFleet_Checkpoint4.pdf) · [Interfejs](checkpoint4/RoboFleet_Interfejs.pdf) |
 
 ## Technologie
 
